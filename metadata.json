@@ -1,0 +1,6 @@
+{
+  "name": "AI Life Simulator",
+  "description": "An intelligent future decision prediction and simulation platform for exploring alternative career, skill, and life trajectories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
